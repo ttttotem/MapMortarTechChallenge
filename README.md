@@ -1,3 +1,4 @@
+TechChallenge for MapMortar, flask + pydantic CRUD app 
 
 Thoughts / Assumptions:
 
